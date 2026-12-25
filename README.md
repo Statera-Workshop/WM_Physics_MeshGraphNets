@@ -20,6 +20,7 @@
 - Verdict: **fail** - not better than the reference
 - 20-step roll-out position RMSE: **0.0836** (reference: 0.0408)
 - Training loss, first 10 % -> last 10 % of steps: 286.27322 -> 35.84084
+- Re-check with 10x training steps: **fail** - 20-step roll-out position RMSE = 0.0643 (reference 0.0408)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
